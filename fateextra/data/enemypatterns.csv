@@ -1,0 +1,1879 @@
+Klein, B B A B B A 
+Klein, B B B B B B 
+Klein, B B G G B B
+Inspire, A G G G A G
+Inspire, A * B B G *
+Inspire, G G B B A G
+Inspire, G G B B G G
+Inspire, G G G G G G
+Crix, A A B B B A
+Crix, A B B B A A
+Crix, B A B B A A
+Viper, G A B * * *
+Viper, G B A G * *
+Viper, G B B B G G
+Viper, G B G B G B
+Viper, G G B B G B
+Viper, G G B G G B
+Cluster Horn, A G B A G B
+Cluster Horn, B A G B A G
+Cluster Horn, G B A G B A
+Rider, A A A A A B
+Rider, A A B B A B
+Rider, A B A A G B
+Rider, A B A B A B
+Rider, A G A B G A
+Rider, A G A G A G
+Rider, A G A G B A
+Rider, A G B A B B
+Rider, A G * B B A
+Rider, B A B A B A
+Rider, B B A B A B
+Rider, G A G A B A
+Rider, G A G A G A
+Rider, G B G A G A
+Rider, SS B A B A B
+Rider, SS G A G A G
+Rider, A A SA A G A
+Rider, A A SA * A G
+Rider, A B SA A A B
+Rider, A G SA B G G
+Rider, B A SA A B A
+Rider, B A SA A G A
+Rider, G A SA A B A
+Rider, G A SA A G A
+Rider, A B A G A EX
+Rider, B A B A G EX
+Rider, B A G G A EX
+Rider, B * A * A EX
+Rider, G G A G B EX
+Rider, G G B G B EX
+Rider, * B G A B EX
+Pradox, B A B B G B
+Pradox, B B A B B A
+Pradox, B B B A B B
+Pradox, B B B B G B
+Pradox, B B G B B G
+Pradox, B B G G B B
+Pradox, B B G G G B
+Insanity, A A B B B A
+Insanity, A A B G B A
+Insanity, A B B A B A
+Insanity, A B B B A A
+Insanity, B A B B A A
+Insanity, B A B B B A
+Fishbite, A A A A A B
+Fishbite, A A B A A G
+Fishbite, A A B B A A
+Fishbite, A A B B A B
+Fishbite, B A A A A A
+Fishbite, B A A A G A
+Swindle, G B A B G B
+Swindle, G B B B G G
+Swindle, G B G B B G
+Swindle, G B G B G B
+Swindle, G G B B G B
+Exe Horn, A G B A G B
+Exe Horn, B A G B A G
+Exe Horn, B A G B G A
+Exe Horn, B A G G B A
+Exe Horn, G A B G A B
+Exe Horn, G B A G B A
+Exe Horn, G B B G A A
+Archer, G A A A B G
+Archer, G A A A G B
+Archer, G A B A A A
+Archer, G A B B B A
+Archer, G A B B B G
+Archer, G A B G G G
+Archer, G A G B B B
+Archer, G A G G G B
+Archer, G B A A A B
+Archer, G B A A A G
+Archer, G B A B B B
+Archer, G B A G G G
+Archer, G B B B A G
+Archer, G B B B G A
+Archer, G B G A A A
+Archer, G B G G G A
+Archer, G B G G G B
+Archer, G G G A B G
+Archer, G G G B A B
+Archer, G G G B A G
+Archer, G G G B G A
+Archer, G G G B G B
+Archer, G B SS B A *
+Archer, G B SS G G G
+Archer, G SS G * * B
+Archer, G A B B B SA
+Archer, G A SA A A A
+Archer, G A SA G G G
+Archer, G B A A A SA
+Archer, G B G G G SA
+Archer, G B SA A A A
+Archer, G B SA B B B
+Archer, G SA A A A B
+Archer, G SA A A A G
+Archer, G SA A G G G
+Archer, G SA B A A A
+Archer, G SA B B B A
+Archer, G SA B B B G
+Archer, G SA B G G G
+Archer, G SA G A A A
+Archer, G SA G B B B
+Archer, G SA G G G A
+Archer, G SA G G G B
+Archer, G A G G G S
+Archer, G A S A B A
+Archer, G A S B B B
+Archer, G S A B B B
+Archer, G EX A B A A
+Archer, G EX A B B B
+Archer, G EX A G G G
+Archer, G EX B A A A
+Archer, G EX B B B A
+Archer, G EX B B B G
+Archer, G EX B G G G
+Archer, G EX G A A A
+Archer, G EX G G G B
+Escher, B A B A B A
+Escher, B A B B A B
+Escher, B A B B G B
+Escher, B A G G B A
+Escher, B B A B B G
+Escher, B B B A B B
+Escher, B B B A G B
+Escher, B B B B A B
+Escher, B B B B B B
+Escher, B B B B G B
+Escher, B B G A B B
+Escher, B G B G B G
+Prophecy, A G A A A G
+Prophecy, A G A G A G
+Prophecy, A G G B G G
+Prophecy, A G G G G *
+Prophecy, B B G G B B
+Prophecy, B G B G B G
+Prophecy, G A A B A B
+Prophecy, G A G G G G
+Prophecy, G B G A G G
+Prophecy, G B G G G G
+Prophecy, G G A G B G
+Prophecy, G G G B G G
+Weather Drive, A A B B A A
+Weather Drive, A A G G A A
+Weather Drive, B B A A B B
+Weather Drive, B B A A G G
+Weather Drive, B B A A * A
+Weather Drive, B B A B B B
+Weather Drive, B B G G B B
+Weather Drive, G G A A G G
+Weather Drive, G G B B G G
+Unknown, A B A B G A
+Unknown, A B A G B A
+Unknown, A B G A * A
+Unknown, A B G B G B
+Unknown, A B G * A G
+Unknown, A G A B G A
+Unknown, A G B A B A
+Unknown, A G B A B G
+Unknown, B A B A B A
+Unknown, B A B G B G
+Unknown, B A G B G B
+Unknown, B A G * A B
+Unknown, B B A B * B
+Unknown, B B A G A G
+Unknown, B B B B B B
+Unknown, B G A A G B
+Unknown, B G A G B G
+Unknown, G A A G G B
+Unknown, G A B G A G
+Unknown, G B A B A B
+Unknown, G B A G B G
+Unknown, G B G A B A
+Unknown, G B * B G *
+Unknown, G G G G G G
+Unknown, * G A * B A
+Unknown, A B SS G B SS
+Unknown, A B SS G G A
+Unknown, A G G A B SS
+Unknown, B G A * SS A
+Unknown, B SS A G A G
+Unknown, G A G B SS A
+Unknown, G G B SS A A
+Unknown, SS A A G G B
+Unknown, SS B B B B B
+Unknown, SS G G G G G
+Earthcall, A A B B B A
+Earthcall, A A B B G A
+Earthcall, A A B G B A
+Earthcall, A B B A B A
+Earthcall, A B B B A A
+Earthcall, A B B B B A
+Earthcall, A G B B B A
+Earthcall, A G B B G A
+Earthcall, B A B B A A
+Earthcall, B A B B B A
+Earthcall, B B B A A A
+Monophobia, A B G B B B
+Monophobia, A G G G B G
+Monophobia, B B B A B A
+Monophobia, B G G G G A
+Monophobia, G A A B A A
+Monophobia, G B B A B B
+Caster, SS A A G G B
+Caster, B SA A G A G
+Caster, A B SA G G A
+Caster, G G B SA A A
+Caster, G A G B SA A
+Caster, A G G A B SS
+Caster, A B SA G B SA
+Caster, G B A B B SA
+Caster, i, Caster’s patterns always go in that order in a loop. If you let a loop finish, she will use her Noble Phantasm outside of a turn, which damages you and effectively resets her to the beginning of the fight.
+Agitator, G A G B * B
+Agitator, G B A B G B
+Agitator, G B B B A G
+Agitator, G B B B G G
+Agitator, G B G B B B
+Agitator, G B G B B G
+Agitator, G B G B G B
+Agitator, G G B B A G
+Agitator, G G B B B G
+Agitator, G G B B G B
+Agitator, G G B B G G
+Moondust, B A A A B B
+Moondust, B A A B B B
+Moondust, B A A G B B
+Moondust, B A G A B B
+Moondust, B A G B B B
+Moondust, B A G G B B
+Moondust, B B A A A B
+Moondust, B B A A B B
+Moondust, B B A A G B
+Moondust, B B A B B B
+Moondust, B B A G A B
+Moondust, B B A G B B
+Moondust, B B A G G B
+Moondust, B B B A A B
+Moondust, B B B A G B
+Moondust, B B B G A B
+Moondust, B B B G B B
+Moondust, B B B G G B
+Moondust, B B G A A B
+Moondust, B B G A G B
+Moondust, B B G B B B
+Moondust, B B G G A B
+Moondust, B B G G B B
+Moondust, B B G G G B
+Moondust, B G A A B B
+Moondust, B G A B B B
+Moondust, B G A G B B
+Moondust, B G G A B B
+Moondust, B G G B B B
+Moondust, B G G G B B
+Moondust, B G G G G B
+Moondust, i, Sometimes replaces the first action with an attack Skill.
+Nephilim:α, A B A G A B
+Nephilim:α, A B A G B G
+Nephilim:α, A B G A G A
+Nephilim:α, A B G B A B
+Nephilim:α, A B G B G B
+Nephilim:α, A B G G B *
+Nephilim:α, A G A B A G
+Nephilim:α, A G A G B G
+Nephilim:α, A G B G A B
+Nephilim:α, A G B G A G
+Nephilim:α, A G B * B A
+Nephilim:α, A G G A B G
+Nephilim:α, B A B A B G
+Nephilim:α, B A B A G B
+Nephilim:α, B A G A G A
+Nephilim:α, B G A B A B
+Nephilim:α, B G A G B G
+Nephilim:α, B G B G B A
+Nephilim:α, G A B G A A
+Nephilim:α, G A B G A G
+Nephilim:α, G A G A B A
+Nephilim:α, G A G A B G
+Nephilim:α, G A G A G A
+Nephilim:α, G B A B G A
+Nephilim:α, G B A G B A
+Nephilim:α, G B G A G A
+Nephilim:α, G G A G B A
+Nephilim:α, G * G A G B
+Glass Runner, A A B B B B
+Glass Runner, A A B B G G
+Glass Runner, A A G G B B
+Glass Runner, A A G G G G
+Glass Runner, B B A A A A
+Glass Runner, B B A A G G
+Glass Runner, B B G G A A
+Glass Runner, B B G G G G
+Glass Runner, G G A A A A
+Glass Runner, G G A A B B
+Glass Runner, G G B B A A
+Glass Runner, G G B B B B
+Carnivore, A A A B B A
+Carnivore, A A A B G A
+Carnivore, A A A G A A
+Carnivore, A A A G B A
+Carnivore, A A A G G A
+Carnivore, A B A G B A
+Carnivore, A B B B A *
+Carnivore, A B B G A A
+Carnivore, A B G B A A
+Carnivore, A B G G A A
+Carnivore, A G B B A A
+Carnivore, A G B G A A
+Carnivore, A G G B A A
+Carnivore, A G G G A A
+Carnivore, B A A B A A
+Carnivore, B A A B G A
+Carnivore, B A A G A A
+Carnivore, B A B A B A
+Carnivore, B A B A G A
+Carnivore, B A G A B A
+Carnivore, B A G A G A
+Carnivore, G A A G A A
+Carnivore, G A A * G A
+Carnivore, G A B A B A
+Carnivore, G A B A G A
+Carnivore, G A B A G G
+Carnivore, G A G A B A
+Carnivore, G A G A G A
+Carnivore, G B B G B B
+Carnivore, G B G B A A
+Agoraphobia, A B B G A B
+Agoraphobia, A B G A A A
+Agoraphobia, A B G B A *
+Agoraphobia, A B G B B B
+Agoraphobia, A G B G A G
+Agoraphobia, A G G A B G
+Agoraphobia, A G G G B B
+Agoraphobia, A G G G B G
+Agoraphobia, B G G G G A
+Agoraphobia, G A A B A A
+Agoraphobia, G A B G A A
+Agoraphobia, G B B A B B
+Lancer, A A G B A B
+Lancer, A A G B B G
+Lancer, A A G G B G
+Lancer, A * B * B A
+Lancer, B A B G A B
+Lancer, B A * B * *
+Lancer, B B G B G A
+Lancer, B B G G A G
+Lancer, G A B B B B
+Lancer, G B B A A *
+Lancer, G G G G G G
+Lancer, SS A A A A A
+Lancer, SS A A A A B
+Lancer, SS A A A B A
+Lancer, SS A A A B B
+Lancer, SS A A B B B
+Lancer, SS A B A A A
+Lancer, SS A B A B A
+Lancer, SS A B B A B
+Lancer, SS A B B B B
+Lancer, SS B A A A A
+Lancer, SS B A A B B
+Lancer, SS B A A G A
+Lancer, SS B A B A A
+Lancer, SS B A B B A
+Lancer, SS B A B B B
+Lancer, SS B B B A A
+Lancer, SS B B B A B
+Lancer, SS B B B B B
+Lancer, A A B SA A B
+Lancer, A A B SA A G
+Lancer, A A B SA B G
+Lancer, A A G SA A A
+Lancer, A A G SA B G
+Lancer, A A G SA G B
+Lancer, A B A SA B B
+Lancer, A G A SA A A
+Lancer, A G A SA B B
+Lancer, A G B SA A A
+Lancer, B A B SA A A
+Lancer, B A G SA B B
+Lancer, B B A SA A G
+Lancer, B B A SA B A
+Lancer, B B A SA B G
+Lancer, B B G SA A B
+Lancer, B B G SA A G
+Lancer, B B G SA B A
+Lancer, B B G SA B B
+Lancer, B G B SA A A
+Lancer, B G B SA * B
+Lancer, G A G SA B B
+Lancer, G B A SA A A
+Lancer, G B A SA B B
+Lancer, G B G SA A A
+Lancer, G B G SA B B
+Lancer, G G A SA B B
+Lancer, * * A SA G B
+Lancer, A A B A G EX
+Lancer, A A B B G EX
+Lancer, A A G A G EX
+Lancer, A A G B A EX
+Lancer, A A G G B EX
+Lancer, A * B A B EX
+Lancer, B B A A B EX
+Lancer, B B A A G EX
+Lancer, B B A B A EX
+Lancer, B B G A B EX
+Lancer, B B G B * EX
+Lancer, B B * G B EX
+Berserker, A B W B W B
+Berserker, A G G G W A
+Berserker, A G W B W G
+Berserker, A W B B B G
+Berserker, A W G W B A
+Berserker, A W W G B G
+Berserker, B B B * B *
+Berserker, B G A W G *
+Berserker, B G B W G B
+Berserker, B W A W A G
+Berserker, B W B A B *
+Berserker, B W B W A G
+Berserker, B W B W B A
+Berserker, B W G W B A
+Berserker, B W G W G A
+Berserker, B W W A B G
+Berserker, B W W B A B
+Berserker, B W W B G B
+Berserker, B W W G B B
+Berserker, G A W A W A
+Berserker, G B B W B G
+Berserker, G B W A * *
+Berserker, G W B A G A
+Berserker, G W B W A G
+Berserker, G W B W B A
+Berserker, G W B W B G
+Berserker, G W B W G A
+Berserker, G W G W A G
+Berserker, G W G W B A
+Berserker, G W W A G A
+Berserker, G W W A G B
+Berserker, G W W B A G
+Berserker, A A W SS A A
+Berserker, A A W SS W B
+Berserker, A B W SS A G
+Berserker, A B W SS G A
+Berserker, A G A SS * B
+Berserker, A W W SS B A
+Berserker, B A W SS W A
+Berserker, B A W SS W G
+Berserker, B B W SS A B
+Berserker, B B W SS W A
+Berserker, B G W SS W A
+Berserker, B G W SS W G
+Berserker, B W B SS B A
+Berserker, B W G SS B G
+Berserker, B W G SS G B
+Berserker, B W W SS A B
+Berserker, G A W SS W B
+Berserker, G G G SS G A
+Berserker, G G W SS W G
+Berserker, G W A SS A B
+Berserker, G W W SS B A
+Berserker, G W W SS G A
+Berserker, A W B B G SA
+Berserker, A W W * G SA
+Berserker, B A W B B SA
+Berserker, B W W A B SA
+Berserker, B W W B A SA
+Berserker, B W W B G SA
+Berserker, B W W G B SA
+Berserker, G B W B W SA
+Berserker, A B W SS W EX
+Berserker, A G W SS W EX
+Berserker, A W B W A EX
+Berserker, A W W B B EX
+Berserker, A W W G B EX
+Berserker, A W W SS A EX
+Berserker, A W W SS B EX
+Berserker, A W W SS G EX
+Berserker, B A W SS W EX
+Berserker, B B W SS W EX
+Berserker, B G W SS W EX
+Berserker, B W B W B EX
+Berserker, B W W B B EX
+Berserker, B W W SS A EX
+Berserker, B W W SS B EX
+Berserker, B W W SS G EX
+Berserker, B * B SS G EX
+Berserker, G A W SS W EX
+Berserker, G B G SS W EX
+Berserker, G B W SS W EX
+Berserker, G W B W B EX
+Berserker, G W G G * EX
+Berserker, G W G W * EX
+Berserker, G W W A B EX
+Berserker, G W W B B EX
+Berserker, G W W G B EX
+Berserker, G W W SS A EX
+Berserker, G W W SS B EX
+Blazing Soul, A A B B B A
+Blazing Soul, A A B G B A
+Blazing Soul, A B B A A A
+Blazing Soul, A B B A B A
+Blazing Soul, A B B B A A
+Blazing Soul, A G B B B A
+Blazing Soul, A G B B B B
+Blazing Soul, B A A B A A
+Blazing Soul, B A B B A A
+Blazing Soul, B B B A A A
+Blazing Soul, G A A B * *
+Blazing Soul, G A B B B A
+Blazing Soul, G A B * G *
+Blazing Soul, G B B B B A
+Blazing Soul, A SA B B B A
+Blazing Soul, SA A B B B A
+Blazing Soul, SA B B B B A
+Blazing Soul, SA B G B B B
+Necrophobia, A B G B B B
+Necrophobia, A G G G B G
+Necrophobia, B B G G G A
+Necrophobia, B G B B * *
+Necrophobia, B G G G B G
+Necrophobia, B G G G G A
+Necrophobia, G A A B A A
+Necrophobia, G B B A B B
+Necrophobia, SA B G B B B
+Punishment, A B G * * B
+Punishment, A G A G A G
+Punishment, A G A G B G
+Punishment, A G B G A G
+Punishment, A G B G B G
+Punishment, A G G A G G
+Punishment, A G G B G G
+Punishment, B G A G B G
+Punishment, B G B G A G
+Punishment, B G B G B G
+Punishment, B G G A G G
+Punishment, B G G B G G
+Punishment, B G G G G G
+Punishment, G A G A A G
+Punishment, G A G A B G
+Punishment, G A G B A G
+Punishment, G A G B B G
+Punishment, G A G G A G
+Punishment, G A G G B G
+Punishment, G B G A A G
+Punishment, G B G A B G
+Punishment, G B G B A G
+Punishment, G B G B B G
+Punishment, G B G G A G
+Punishment, G B G G B G
+Punishment, A G B G A SA
+Punishment, A G B G B SA
+Punishment, A G G A G SA
+Punishment, A G G B G SA
+Punishment, B G A G B SA
+Punishment, B G B G A SA
+Punishment, B G G A G SA
+Punishment, G A G B A SA
+Punishment, G A G G A SA
+Punishment, G B G A B SA
+Punishment, G B G G A SA
+Punishment, G B G G B SA
+Punishment, G G G A B SA
+Nephilim:β, A G A G A G
+Nephilim:β, A G A G G B
+Nephilim:β, B A G A G B
+Nephilim:β, B G A B G B
+Nephilim:β, B G B G B G
+Nephilim:β, G A B A G A
+Nephilim:β, G A B G B A
+Nephilim:β, G B A A A *
+Nephilim:β, G B A B A B
+Nephilim:β, G B A G A B
+Nephilim:β, G B A G B A
+Nephilim:β, G * * A B A
+Nephilim:β, * B A G B G
+Nephilim:β, * * B * G B
+Nephilim:β, * * G A B G
+Nephilim:β, A SA A B A B
+Nephilim:β, A SA A G A B
+Nephilim:β, A SA A G B G
+Nephilim:β, A SA G A G A
+Nephilim:β, A SA G A G B
+Nephilim:β, B SA G A G A
+Nephilim:β, G SA A G B *
+Nephilim:β, * SA A G A G
+Nephilim:β, * SA B G B *
+Nephilim:β, SA A G A * B
+Nephilim:β, SA B A G A B
+Nephilim:β, SA B G B G B
+Nephilim:β, SA B G SA A A
+Nephilim:β, SA B SA * * A
+Nephilim:β, SA G A G A G
+Nephilim:β, SA G A G B SA
+Nephilim:β, SA G B SA * *
+Nephilim:β, SA G SA B * *
+Sandstorm, A A A A B B
+Sandstorm, A A A A G G
+Sandstorm, A A B B A A
+Sandstorm, A A B B G G
+Sandstorm, A A G G A A
+Sandstorm, A A G G B B
+Sandstorm, B B A A B B
+Sandstorm, B B A A G G
+Sandstorm, B B G G A A
+Sandstorm, B B G G B B
+Sandstorm, G G A A B B
+Sandstorm, G G A A G G
+Sandstorm, G G B B A A
+Sandstorm, G G B B G G
+Sandstorm, i, For patterns where the third action is Attack, it sometimes replaces that action with an attack Skill.
+Golem, A A W W A A
+Golem, A A W W B B
+Golem, A A W W G B
+Golem, A A W W G G
+Golem, A B W W A A
+Golem, A B W W A B
+Golem, A B W W A G
+Golem, A B W W B A
+Golem, A B W W B G
+Golem, A B W W G A
+Golem, A B W W G B
+Golem, A G W W A B
+Golem, A G W W B A
+Golem, A G W W B G
+Golem, A G W W G B
+Golem, B A W W A B
+Golem, B A W W B A
+Golem, B A W W B G
+Golem, B B W W A A
+Golem, B B W W B B
+Golem, B B W W G G
+Golem, B G W W A B
+Golem, B G W W A G
+Golem, B G W W B G
+Golem, G A W W A B
+Golem, G A W W A G
+Golem, G A W W B A
+Golem, G A W W B G
+Golem, G A W W G A
+Golem, G A W W G B
+Golem, G B W W A B
+Golem, G B W W B A
+Golem, G B W W G B
+Golem, G G W W A A
+Golem, G G W W A G
+Golem, G G W W B B
+Golem, G G W W G G
+Golem, * G W W G A
+Assassin, SS A A B G B
+Assassin, SS A B A B G
+Assassin, SS A B A G A
+Assassin, SS A B A G B
+Assassin, SS A B G B A
+Assassin, SS A B G B G
+Assassin, SS A B G G A
+Assassin, SS A B G SS A
+Assassin, SS A B SS A B
+Assassin, SS A G A G A
+Assassin, SS A G A G B
+Assassin, SS A G A SS B
+Assassin, SS A G B A B
+Assassin, SS A G B B G
+Assassin, SS A G * SS A
+Assassin, SS A G SS A B
+Assassin, SS A G SS B G
+Assassin, SS A G SS G A
+Assassin, SS A * A G G
+Assassin, SS A * B * A
+Assassin, SS B A A G B
+Assassin, SS B A B A B
+Assassin, SS B A B SS A
+Assassin, SS B A G SS A
+Assassin, SS B A SS B A
+Assassin, SS B A SS G B
+Assassin, SS B B SS A A
+Assassin, SS B G A G B
+Assassin, SS B G B A B
+Assassin, SS B G B G A
+Assassin, SS B G B G B
+Assassin, SS B G B SS A
+Assassin, SS B * G B G
+Assassin, SS B * * A G
+Assassin, SS G A A G B
+Assassin, SS G A B A G
+Assassin, SS G A B SS A
+Assassin, SS G A G A G
+Assassin, SS G A G SS A
+Assassin, SS G A SS A *
+Assassin, SS G A SS B G
+Assassin, SS G A SS G B
+Assassin, SS G B A A A
+Assassin, SS G B A B A
+Assassin, SS G B A G B
+Assassin, SS G B A SS A
+Assassin, SS G B B A B
+Assassin, SS G B B SS B
+Assassin, SS G B G B G
+Assassin, SS G B G SS A
+Assassin, SS G B SS A G
+Assassin, SS G B SS B A
+Assassin, SS G G A SS A
+Assassin, SS G G G A G
+Assassin, SS G G SS A B
+Assassin, SS G G SS G B
+Assassin, SS G SS SS B B
+Assassin, SS * G * B A
+Assassin, SS SS A A G B
+Assassin, SS SS G A G B
+Assassin, SS EX A A G B
+Assassin, SS EX A B A B
+Assassin, SS EX A B A G
+Assassin, SS EX A G A B
+Assassin, SS EX A G B B
+Assassin, SS EX A G B G
+Assassin, SS EX B A G B
+Assassin, SS EX B G B G
+Assassin, SS EX G A G A
+Assassin, SS EX G A G B
+Assassin, SS EX G B A B
+Assassin, SS EX G B G B
+Apostasy, G A B B G A
+Apostasy, G A B B G B
+Apostasy, G A G B B G
+Apostasy, G B A B B G
+Apostasy, G B A B G B
+Apostasy, G B B B G G
+Apostasy, G B G B B G
+Apostasy, G B G B G B
+Apostasy, G G B B A G
+Apostasy, G G B B B G
+Apostasy, G G B B G B
+Apostasy, G A B SA G B
+Apostasy, G B G SA B G
+Apostasy, G G B SA B G
+Tremors, A A A B B A
+Tremors, A A A B G A
+Tremors, A A A G B A
+Tremors, A A A G G A
+Tremors, A A B B B A
+Tremors, A A B B G A
+Tremors, A A B G B A
+Tremors, A A B G G A
+Tremors, A A G B B A
+Tremors, A A G B G A
+Tremors, A A G G G A
+Tremors, A A * B A A
+Tremors, A B A A B A
+Tremors, A B A A G A
+Tremors, A B A B G A
+Tremors, A B A G B A
+Tremors, A B A G G *
+Tremors, A B B A A A
+Tremors, A B B B A A
+Tremors, A B B G A A
+Tremors, A B G A A A
+Tremors, A B G B A A
+Tremors, A B G G A A
+Tremors, A G A A B A
+Tremors, A G A A G A
+Tremors, A G B A A A
+Tremors, A G B B A A
+Tremors, A G B G A A
+Tremors, A G G A A A
+Tremors, A G G G A A
+Tremors, B A A B A A
+Tremors, B A A G A A
+Tremors, B A B A B A
+Tremors, B A B A G A
+Tremors, B A G A B A
+Tremors, B A G A G A
+Tremors, G A A B A A
+Tremors, G A A G A A
+Tremors, G A B A B A
+Tremors, G A B A G A
+Tremors, G A G A B A
+Tremors, G A G A G A
+Tremors, G * G A A A
+Tremors, A A A B SA A
+Tremors, A A A G SA A
+Tremors, A A B SA B A
+Tremors, A A G SA * A
+Tremors, A B A B SA A
+Tremors, A B A G SA A
+Tremors, A B SA A A A
+Tremors, A B SA B A A
+Tremors, A B SA G A A
+Tremors, A G A G SA A
+Tremors, A G SA A A A
+Tremors, A SA A A B A
+Tremors, A SA A A G A
+Tremors, B A A SA A A
+Tremors, B A SA A B A
+Tremors, B A SA A G A
+Tremors, B B A SA * A
+Tremors, G A A SA A A
+Tremors, G A SA A B A
+Tremors, G A SA A G A
+Tremors, * G SA G A *
+Destroyer, A A B G A B
+Destroyer, A A G G G A
+Destroyer, A B B A G G
+Destroyer, A B G A B G
+Destroyer, A G B A B G
+Destroyer, A G B A G B
+Destroyer, A G G A B G
+Destroyer, B A G B A G
+Destroyer, B A G B G A
+Destroyer, B G A B A G
+Destroyer, G A B G A B
+Destroyer, G A B G B A
+Destroyer, G B A G B A
+Destroyer, B A B SA G A
+Destroyer, B A G SA G A
+Destroyer, B G A SA A G
+Gammawave, A A A A A A
+Gammawave, A A A A B B
+Gammawave, A A A A G G
+Gammawave, A A A G G A
+Gammawave, A A B B A A
+Gammawave, A A B B B B
+Gammawave, A A B B G G
+Gammawave, A A G A G B
+Gammawave, A A G G A A
+Gammawave, A A G G B B
+Gammawave, A A G G G G
+Gammawave, B B A A A A
+Gammawave, B B A A B B
+Gammawave, B B A A G G
+Gammawave, B B B B A A
+Gammawave, B B B B B B
+Gammawave, B B B B G G
+Gammawave, B B G G A A
+Gammawave, B B G G B B
+Gammawave, B B G G G G
+Gammawave, G G A A A A
+Gammawave, G G A A B B
+Gammawave, G G A A G G
+Gammawave, G G B B A A
+Gammawave, G G B B B B
+Gammawave, G G B B G G
+Gammawave, G G G G A A
+Gammawave, G G G G B B
+Gammawave, G G G G G G
+Gammawave, i, For patterns where the third action is Attack, it sometimes replaces that action with an attack Skill.
+Nephilim:γ, A B A B G A
+Nephilim:γ, A B A G A G
+Nephilim:γ, A G A B G A
+Nephilim:γ, A G B G B A
+Nephilim:γ, B A B A B G
+Nephilim:γ, B A B A G A
+Nephilim:γ, B A B G A B
+Nephilim:γ, B A G A B A
+Nephilim:γ, B A G B A G
+Nephilim:γ, B G A B A B
+Nephilim:γ, B G A G A G
+Nephilim:γ, B G B B G *
+Nephilim:γ, B G B G A G
+Nephilim:γ, B G B G B *
+Nephilim:γ, G A B A G *
+Nephilim:γ, G A G B * *
+Nephilim:γ, G B A G A B
+Nephilim:γ, G B G A G A
+Nephilim:γ, G B G B A G
+Nephilim:γ, G B G B G A
+Nephilim:γ, G * G A B *
+Nephilim:γ, G * G B G B
+Nephilim:γ, * A G B A B
+Nephilim:γ, * A * B * A
+Nephilim:γ, * A * G A G
+Nephilim:γ, * G B A B *
+Nephilim:γ, B SA B G B G
+Nephilim:γ, G SA A G B G
+Nephilim:γ, G SA B G A B
+Nephilim:γ, G SA B G A G
+Nephilim:γ, G SA * G * A
+Nephilim:γ, SA A G A B SA
+Nephilim:γ, SA A G A G A
+Nephilim:γ, SA A G B A G
+Nephilim:γ, SA A G SA * A
+Nephilim:γ, SA A SA G B G
+Nephilim:γ, SA B A B G B
+Nephilim:γ, SA B A G B SA
+Nephilim:γ, SA B G A B G
+Nephilim:γ, SA B G B G A
+Nephilim:γ, SA G A G A G
+Nephilim:γ, SA G B SA G B
+Nephilim:γ, SA * G * * B
+Moby Dick, A A W G * G
+Moby Dick, A W A W A W
+Moby Dick, A W G W B W
+Moby Dick, B A W A W *
+Moby Dick, B W A W A A
+Moby Dick, B W A W B W
+Moby Dick, B W B W A W
+Moby Dick, B W B W B W
+Moby Dick, B W G W A W
+Moby Dick, G W A W A W
+Moby Dick, G W A W G W
+Moby Dick, G W B A B W
+Moby Dick, G W B W B W
+Moby Dick, G W B W G W
+Moby Dick, G W G W B W
+Moby Dick, G W G W G G
+Moby Dick, W A A A W G
+Moby Dick, W A W A W A
+Moby Dick, W A W * W B
+Moby Dick, W B W A W A
+Moby Dick, W B W B W A
+Moby Dick, W B W G W B
+Moby Dick, W B W G W G
+Moby Dick, W G W A W A
+Moby Dick, W G W A W G
+Moby Dick, W G W B W A
+Moby Dick, W G W B W G
+Moby Dick, W G W G A *
+Moby Dick, W G W G W A
+Moby Dick, W G W G W B
+Moby Dick, W G W G W G
+Moby Dick, * * W A A A
+Moby Dick, A W A SA B W
+Moby Dick, A W B SA B A
+Moby Dick, A * G SA A *
+Moby Dick, B W A SA B W
+Moby Dick, B W G SA B G
+Moby Dick, G W A SA B W
+Moby Dick, G W G SA A W
+Moby Dick, G W G SA B W
+Moby Dick, G W G SA G W
+Moby Dick, W A SA A W G
+Moby Dick, W A SA B W A
+Moby Dick, W A SA B W G
+Moby Dick, W A SA G W B
+Moby Dick, W A SA G W G
+Moby Dick, W A SA W A G
+Moby Dick, W B SA B W G
+Moby Dick, W G A SA A W
+Moby Dick, W G SA B W B
+Moby Dick, W G SA G W A
+Moby Dick, * W A SA A W
+Phalanx, A A W W A A
+Phalanx, A A W W B B
+Phalanx, A A W W G G
+Phalanx, A B W A A A
+Phalanx, A B W W A B
+Phalanx, A B W W A G
+Phalanx, A B W W B A
+Phalanx, A B W W G A
+Phalanx, A B W W G B
+Phalanx, A G W B B G
+Phalanx, A G W W A B
+Phalanx, A G W W B G
+Phalanx, A G W W G B
+Phalanx, A W B W A W
+Phalanx, B A W A A A
+Phalanx, B A W B B B
+Phalanx, B A W G G G
+Phalanx, B A W W A B
+Phalanx, B A W W A G
+Phalanx, B A W W B A
+Phalanx, B A W W B B
+Phalanx, B A W W G B
+Phalanx, B B W W A A
+Phalanx, B B W W G G
+Phalanx, B G W W A B
+Phalanx, B G W W B A
+Phalanx, B G W W B G
+Phalanx, B G W W G A
+Phalanx, B G W W G B
+Phalanx, G A W W A G
+Phalanx, G A W W B A
+Phalanx, G A W W B G
+Phalanx, G A W W G B
+Phalanx, G B W B B B
+Phalanx, G B W W A B
+Phalanx, G B W W A G
+Phalanx, G B W W B A
+Phalanx, G G W W B B
+Phalanx, G G W W G G
+Phalanx, A A SS W G G
+Phalanx, B B W SS A A
+Phalanx, B B W SS B B
+Phalanx, B B SS W A A
+Phalanx, B B SS W B B
+Phalanx, B B SS W G G
+Phalanx, G G SS W A A
+Phalanx, G G SS W G G
+Phalanx, G W G SS A W
+Berserker, A A W B B A
+Berserker, A B W W A A
+Berserker, A B W W B G
+Berserker, A B W W G A
+Berserker, A G W W A G
+Berserker, A G W W A W
+Berserker, A W A G W G
+Berserker, A W B G W A
+Berserker, A W B G W B
+Berserker, A W G A W B
+Berserker, A W G A W G
+Berserker, B A W W B G
+Berserker, B A W W G A
+Berserker, B B W W B *
+Berserker, B G W G A B
+Berserker, B G W W A G
+Berserker, B G W W B B
+Berserker, B G W W B G
+Berserker, B G W W G A
+Berserker, B G W W G B
+Berserker, B W A B W *
+Berserker, B W A G W B
+Berserker, B W A G W G
+Berserker, B W B A W B
+Berserker, B W B B W B
+Berserker, B W G A W G
+Berserker, B W G B W B
+Berserker, B W W W G B
+Berserker, G A B W B G
+Berserker, G A W W A *
+Berserker, G A W W G B
+Berserker, G G A B G W
+Berserker, G G G B W G
+Berserker, G W A G W G
+Berserker, G W G A B A
+Berserker, G W G B W G
+Berserker, G W G G A B
+Berserker, G W G * W B
+Berserker, G * W W A G
+Berserker, W A A G G *
+Berserker, W A B A G W
+Berserker, W A B G A W
+Berserker, W A B G B W
+Berserker, W A G B A W
+Berserker, W A G B G W
+Berserker, W B A B A W
+Berserker, W B A G A W
+Berserker, W B A G B G
+Berserker, W B A G B W
+Berserker, W B G A G W
+Berserker, W G A A B G
+Berserker, W G A B A W
+Berserker, W G A B B W
+Berserker, W G A B G W
+Berserker, W G A G A B
+Berserker, W G A G B W
+Berserker, W G B A G W
+Berserker, W G B G A W
+Berserker, SS B W W B A
+Berserker, SS W B A W B
+Berserker, SS W B G W G
+Berserker, A G W W SA B
+Berserker, A W SA A W B
+Berserker, A W SA G W G
+Berserker, B A W W SA G
+Berserker, B W SA G W A
+Berserker, G W SA A W G
+Berserker, W SA B A G W
+Berserker, W SA * G B W
+Berserker, A B W W S A
+Berserker, A B W W S G
+Berserker, A G W W * S
+Berserker, A W S A W G
+Berserker, A W S B W A
+Berserker, A W S G W A
+Berserker, B A W W S A
+Berserker, B G W W S A
+Berserker, B G W W S G
+Berserker, B W S B W B
+Berserker, G A W W S A
+Berserker, G A W W S G
+Berserker, G B W W S A
+Berserker, G B W W S B
+Berserker, G B W W S G
+Berserker, G W S A B A
+Berserker, G W S G W A
+Berserker, G S B W A B
+Berserker, W S A B G W
+Berserker, W S A B W W
+Berserker, W S A G A W
+Berserker, W S B A B W
+Berserker, W S B B * W
+Berserker, W S G A B W
+Berserker, W S G B * W
+Berserker, S A W W B G
+Berserker, S B W W A A
+Berserker, S B W W A B
+Berserker, S B W W A G
+Berserker, S B W W B G
+Berserker, S B W W G A
+Berserker, S B W W G B
+Berserker, S G G W B A
+Berserker, S W A B W B
+Berserker, S W B G W A
+Berserker, S W B G W B
+Berserker, S W B W W B
+Berserker, S W * A W A
+Berserker, W W EX W W W
+Lancer, A B A B B A
+Lancer, A B A G G A
+Lancer, A B B A B A
+Lancer, A B B A B G
+Lancer, A B G B B A
+Lancer, A B G B B G
+Lancer, A G A B B G
+Lancer, A G A G G A
+Lancer, A G B A A B
+Lancer, A G B A A G
+Lancer, A G G A G *
+Lancer, A G G B A *
+Lancer, A G G B G A
+Lancer, B A A B A G
+Lancer, B A A B G B
+Lancer, B A G B B A
+Lancer, B A G B B G
+Lancer, B A G G B G
+Lancer, B G A B B A
+Lancer, B G A G G A
+Lancer, B G B A A B
+Lancer, B G B A A G
+Lancer, B G B G G A
+Lancer, B G G A B G
+Lancer, G A A G B A
+Lancer, G A A G B G
+Lancer, G A G B B A
+Lancer, G B A B B G
+Lancer, G B A G G B
+Lancer, G B B A B A
+Lancer, G B B A B G
+Lancer, G B G A A G
+Lancer, SS B B A B G
+Lancer, SS B B B G A
+Lancer, SS B G G G A
+Lancer, SS G B G G B
+Lancer, SS G G A B A
+Lancer, SS G G A B G
+Lancer, SS G G A G A
+Lancer, SS G G A G B
+Lancer, SS G G B A B
+Lancer, SS G G B A G
+Lancer, SS G G B G A
+Lancer, SS G G B G B
+Lancer, A B SA A A B
+Lancer, A B SA G G A
+Lancer, A B SA G G B
+Lancer, A G SA B B A
+Lancer, A G SA B B G
+Lancer, B A SA B B A
+Lancer, B A SA B B G
+Lancer, B A SA G G B
+Lancer, B B SA B B G
+Lancer, B G SA A A B
+Lancer, B G SA A A G
+Lancer, B G SA G G B
+Lancer, G A SA A A B
+Lancer, G A SA A A G
+Lancer, G A SA B B A
+Lancer, G A SA B B G
+Lancer, G A SA G G B
+Lancer, G B SA B B A
+Lancer, G B SA G G A
+Lancer, SA A A G A *
+Lancer, SA A B G G B
+Lancer, SA A G A A G
+Lancer, SA A G B B A
+Lancer, SA A G B B G
+Lancer, SA A SA G G A
+Lancer, SA B A B B A
+Lancer, SA B A B B G
+Lancer, SA B G A A G
+Lancer, SA G A B B G
+Lancer, SA G * * * A
+Lancer, SA G SA A A G
+Lancer, S A A A G B
+Lancer, S A A B G A
+Lancer, S A A B * G
+Lancer, S A B A A B
+Lancer, S A B A A G
+Lancer, S A G A A B
+Lancer, S B A G G A
+Lancer, S B A G G B
+Lancer, S B B G A B
+Lancer, S B B G B A
+Lancer, S B G B B G
+Lancer, S G B A A G
+Lancer, A B G B B EX
+Lancer, A G B A A EX
+Lancer, B A A EX A B
+Lancer, B A A EX B G
+Lancer, B A G B B EX
+Lancer, B G B A A EX
+Lancer, B G B G G EX
+Lancer, B G G EX A G
+Lancer, B G G EX B A
+Lancer, G A A EX A B
+Lancer, G A G A A EX
+Lancer, G B A G G EX
+Lancer, G B B EX B B
+Lancer, * B B EX G A
+Lancer, SA G SA A A EX
+Lancer, SA G SA B B EX
+Thelemagica, A G A G A G
+Thelemagica, A G A G B G
+Thelemagica, A G B G A G
+Thelemagica, A G B G B G
+Thelemagica, A G G B G G
+Thelemagica, A G G G A G
+Thelemagica, B G A G B G
+Thelemagica, B G B G A G
+Thelemagica, B G B G B G
+Thelemagica, B G G A G G
+Thelemagica, B G G B G G
+Thelemagica, G A A G A G
+Thelemagica, G A A G B G
+Thelemagica, G A B B A B
+Thelemagica, G A B G A G
+Thelemagica, G A G A A G
+Thelemagica, G A G A B G
+Thelemagica, G A G A G A
+Thelemagica, G A G A G B
+Thelemagica, G A G B A G
+Thelemagica, G A G B G G
+Thelemagica, G A G G A G
+Thelemagica, G A G G B G
+Thelemagica, G B A B A *
+Thelemagica, G B A G A G
+Thelemagica, G B B G A G
+Thelemagica, G B B G B G
+Thelemagica, G B G B A G
+Thelemagica, G B G B B G
+Thelemagica, G B G B G B
+Thelemagica, A G A G A SA
+Thelemagica, A G A G B SA
+Thelemagica, A G B G A SA
+Thelemagica, A G G G B SA
+Thelemagica, B G A G A SA
+Thelemagica, B G A G B SA
+Thelemagica, B G B G A SA
+Thelemagica, B G B G B SA
+Thelemagica, B G G B G SA
+Thelemagica, B G G G B SA
+Thelemagica, G A A G A SA
+Thelemagica, G A A G B SA
+Thelemagica, G A B G A SA
+Thelemagica, G A B G B SA
+Thelemagica, G A G A A SA
+Thelemagica, G A G A B SA
+Thelemagica, G A G A G SA
+Thelemagica, G A G B A SA
+Thelemagica, G A G B B SA
+Thelemagica, G A G B G SA
+Thelemagica, G A G G B SA
+Thelemagica, G B A G A SA
+Thelemagica, G B A G B SA
+Thelemagica, G B B G A SA
+Thelemagica, G B B G B SA
+Thelemagica, G B G A A SA
+Thelemagica, G B G A G SA
+Thelemagica, G B G B A SA
+Thelemagica, G B G B B SA
+Thelemagica, G B G B G SA
+Doomsday, A B G A B A
+Doomsday, A B G A G A 
+Doomsday, A B G A G B
+Doomsday, A G B A B A
+Doomsday, A G B A B G
+Doomsday, A G B A G A
+Doomsday, A G B A G B
+Doomsday, B A G B A B
+Doomsday, B A G B A G
+Doomsday, B A G B G A
+Doomsday, B A G B G B
+Doomsday, B G G B A *
+Doomsday, G A B A G A
+Doomsday, G A B G A B
+Doomsday, G A B G A G
+Doomsday, G A B G B A
+Doomsday, G A B G B G
+Doomsday, G B A G A B
+Doomsday, G B A G A G
+Doomsday, G B A G B A
+Doomsday, G B A G B G
+Doomsday, B A G SA A A
+Doomsday, B A G SA B A
+Doomsday, B A G SA G A
+Doomsday, B G A SA A G
+Doomsday, B G A SA B A
+Doomsday, B G A SA B G
+Doomsday, B G A SA G A
+Doomsday, B G A SA G B
+Sodom's Gate, A A A A B A
+Sodom's Gate, A A A A G A
+Sodom's Gate, A A A B B A
+Sodom's Gate, A A A B G A
+Sodom's Gate, A A A G B A
+Sodom's Gate, A A A G G A
+Sodom's Gate, A A B A A A
+Sodom's Gate, A A B B B A
+Sodom's Gate, A A B B G A
+Sodom's Gate, A A B G A A
+Sodom's Gate, A A B G G A
+Sodom's Gate, A A G A A A
+Sodom's Gate, A A G B B A
+Sodom's Gate, A A G B G A
+Sodom's Gate, A A G G A A
+Sodom's Gate, A A G G B A
+Sodom's Gate, A B A A B A
+Sodom's Gate, A B A A G A
+Sodom's Gate, A B B A A A
+Sodom's Gate, A B B B A A
+Sodom's Gate, A B B G A A
+Sodom's Gate, A B G A A A
+Sodom's Gate, A B G B A A
+Sodom's Gate, A G A A G A
+Sodom's Gate, A G A B B A
+Sodom's Gate, A G A G G A
+Sodom's Gate, A G B A A A
+Sodom's Gate, A G G A A A
+Sodom's Gate, A G G B A *
+Sodom's Gate, A G G G G B
+Sodom's Gate, B A A A B A
+Sodom's Gate, B A A B A A
+Sodom's Gate, B A A G A A
+Sodom's Gate, B A B A A A
+Sodom's Gate, B A * * G A
+Sodom's Gate, B G G G G A
+Sodom's Gate, G A A A G A
+Sodom's Gate, G A A A G B
+Sodom's Gate, G A A B A A
+Sodom's Gate, G A A G A A
+Sodom's Gate, G A B A A A
+Sodom's Gate, G A B A G A
+Sodom's Gate, G A G A B A
+Sodom's Gate, G A G A G A
+Sodom's Gate, A A A A SA A
+Sodom's Gate, A A A B SA A
+Sodom's Gate, A A A G SA A
+Sodom's Gate, A A A SA * *
+Sodom's Gate, A A G SA G A
+Sodom's Gate, A A SA A A A
+Sodom's Gate, A B A B SA *
+Sodom's Gate, A B A G SA A
+Sodom's Gate, A B SA A A A
+Sodom's Gate, A G A A SA A
+Sodom's Gate, A G SA A A A
+Sodom's Gate, A SA A A B A
+Sodom's Gate, B A A SA A A
+Sodom's Gate, B G A SA A B
+Sodom's Gate, G A A SA A A
+Sodom's Gate, * * SA A G A
+Nephilim:Δ, A B A G B A
+Nephilim:Δ, A B A G B G
+Nephilim:Δ, A B G B A B
+Nephilim:Δ, A B G B A G
+Nephilim:Δ, A B G B G A
+Nephilim:Δ, A G A B A *
+Nephilim:Δ, A G A G B G
+Nephilim:Δ, A G B G A B
+Nephilim:Δ, A G B G B G
+Nephilim:Δ, A * B A G B
+Nephilim:Δ, A * B G B A
+Nephilim:Δ, A * * A B *
+Nephilim:Δ, B A B G A B
+Nephilim:Δ, B A G B A G
+Nephilim:Δ, B G A B G A
+Nephilim:Δ, B G A B G B
+Nephilim:Δ, B G A G B A
+Nephilim:Δ, B G B A G B
+Nephilim:Δ, B G B G A G
+Nephilim:Δ, B * G * G B
+Nephilim:Δ, G A G A B G
+Nephilim:Δ, G A G A G B
+Nephilim:Δ, G B A B A B
+Nephilim:Δ, G B A G A B
+Nephilim:Δ, G B A G B A
+Nephilim:Δ, G B G A B A
+Nephilim:Δ, G B G A B G
+Nephilim:Δ, G B G A G B
+Nephilim:Δ, G B G B G B
+Nephilim:Δ, G * B A * A
+Nephilim:Δ, G * B * B *
+Nephilim:Δ, G * G B G A
+Nephilim:Δ, A B SA A G A
+Nephilim:Δ, A G SA A G *
+Nephilim:Δ, A SA A B A G
+Nephilim:Δ, A SA A G B A
+Nephilim:Δ, A SA G A G B
+Nephilim:Δ, B A SA A B A
+Nephilim:Δ, B A SA B A G
+Nephilim:Δ, B A SA B G B
+Nephilim:Δ, B G SA G B G
+Nephilim:Δ, B SA G A B A
+Nephilim:Δ, B SA G A B G
+Nephilim:Δ, G SA A B A G
+Nephilim:Δ, G SA B G A B
+Nephilim:Δ, SA A B A G A
+Nephilim:Δ, SA B A B A SA
+Nephilim:Δ, SA B A SA B G
+Nephilim:Δ, SA B A SA G B
+Nephilim:Δ, SA B G A B G
+Nephilim:Δ, SA B G B G SA
+Nephilim:Δ, SA B G B SA *
+Nephilim:Δ, SA B * G A SA
+Nephilim:Δ, SA B * * SA B
+Nephilim:Δ, SA G A B A SA
+Nephilim:Δ, SA G A G B SA
+Nephilim:Δ, SA G B A SA G
+Nephilim:Δ, SA G B SA A B
+Nephilim:Δ, SA * B G B SA
+SE.RE.PH, A A B B G G
+SE.RE.PH, A A G G A A 
+SE.RE.PH, A A G G A B
+SE.RE.PH, A A G G B B
+SE.RE.PH, A B G B G A
+SE.RE.PH, A B G B G B
+SE.RE.PH, A G A G A B
+SE.RE.PH, A G B A G A
+SE.RE.PH, A G B G A G
+SE.RE.PH, A G B G B A
+SE.RE.PH, A G B G B G
+SE.RE.PH, B A B G B A
+SE.RE.PH, B A G A G B
+SE.RE.PH, B A G B A B
+SE.RE.PH, B B A A G G
+SE.RE.PH, B B G G A A
+SE.RE.PH, B B G G B B
+SE.RE.PH, B G A B G B
+SE.RE.PH, B G A G A B
+SE.RE.PH, B G B A B A
+SE.RE.PH, G A B A B A
+SE.RE.PH, G A B A B G
+SE.RE.PH, G A B A G A
+SE.RE.PH, G A B G B A
+SE.RE.PH, G A G A B G
+SE.RE.PH, G A G A * B
+SE.RE.PH, G A G B G B
+SE.RE.PH, G A * G B G
+SE.RE.PH, G G A A B B
+SE.RE.PH, G G A A G G
+SE.RE.PH, G G B B A A
+SE.RE.PH, G G B B G G
+SE.RE.PH, G * * B A G
+SE.RE.PH, A G SS A A *
+SE.RE.PH, A G SS A * A
+SE.RE.PH, A G SS B A B
+SE.RE.PH, A G SS G B A
+SE.RE.PH, B A SS A B A
+SE.RE.PH, G B SS A * A
+SE.RE.PH, G B SS G B B
+SE.RE.PH, SS A B A G *
+SE.RE.PH, SS A * A * G
+SE.RE.PH, SS B A * A B
+SE.RE.PH, SS B G B B A
+Claustrophobia, A B G B B B
+Claustrophobia, A G G G B G
+Claustrophobia, B G G G G A
+Claustrophobia, G A A B A A
+Claustrophobia, G B B A B B
+Claustrophobia, A G G G B SA
+Claustrophobia, A SA G B B B
+Claustrophobia, B G G G SA A
+Claustrophobia, G A SA B A A
+Claustrophobia, G B B SA B B
+Claustrophobia, SA B G B B B
+Claustrophobia, SA B G B G B
+Fortress, A A A W A B
+Fortress, A A A W B A
+Fortress, A A A W B B
+Fortress, A A A W B G
+Fortress, A A A W G A
+Fortress, A A W W A A
+Fortress, A A W W G G
+Fortress, A B A W B A
+Fortress, A B A W B G
+Fortress, A B G W A B
+Fortress, A B G W A G
+Fortress, A B G W B A
+Fortress, A B G W B G
+Fortress, A B G W G B
+Fortress, A G A W B A
+Fortress, A G A W G B
+Fortress, A G B W B A
+Fortress, A G B W B G
+Fortress, A G B W G A
+Fortress, A G B W G B
+Fortress, B A B W A B
+Fortress, B A B W B G
+Fortress, B A G W A B
+Fortress, B A G W B G
+Fortress, B A G W G B
+Fortress, B B B W A B
+Fortress, B B B W A G
+Fortress, B B B W B A
+Fortress, B B B W G A
+Fortress, B B B W G B
+Fortress, B B W W B B
+Fortress, B G A W B A
+Fortress, B G B W B A
+Fortress, G A B W G A
+Fortress, G A G W A B
+Fortress, G A G W B A
+Fortress, G B A W B A
+Fortress, G B A W G A
+Fortress, G B G W B A
+Fortress, G G G W A B
+Fortress, G G G W A G
+Fortress, G G G W B A
+Fortress, G G G W B G
+Fortress, G G G W G B
+Fortress, G G W W A A
+Fortress, G G W W B B
+Fortress, G G W W G G
+Fortress, G * A B B A
+Fortress, G * G G A G
+Fortress, * B G B A G
+Fortress, * G * B * *
+Fortress, * * * G * A
+Fortress, A A W S A A
+Fortress, B B W S A A
+Fortress, B B W S G G
+Fortress, B B S B * *
+Fortress, B B S W B B
+Fortress, G G W S G G
+Fortress, G G S W * *
+Saber, A B A B G A
+Saber, A G A G B A
+Saber, A G B G B A
+Saber, A * G A G A
+Saber, B A B A B B
+Saber, B A B G A B
+Saber, B A G A B B
+Saber, B A G B A B
+Saber, B A G B G B
+Saber, B B G B A A
+Saber, B G A B G G
+Saber, B G A G B B
+Saber, B G B A B B
+Saber, B G * G B A
+Saber, G A B A B G
+Saber, G A B G A G
+Saber, G A G A G G
+Saber, G B A B A G
+Saber, G B A G B G
+Saber, G B G B G G
+Saber, G B G * A G
+Saber, A G B SS A A
+Saber, A SS A B SS A
+Saber, A SS A G SS A
+Saber, A SS B A SS A
+Saber, A SS B A SS B
+Saber, A SS B G SS A
+Saber, A SS G A SS A
+Saber, A SS G B SS A
+Saber, A SS G * SS B
+Saber, B G A SS G B
+Saber, B SS A B SS B
+Saber, B SS A G SS B
+Saber, B SS B A SS B
+Saber, B SS B G SS B
+Saber, B SS G A SS B
+Saber, B SS G B SS B
+Saber, G A B SS B G
+Saber, G SS A B SS G
+Saber, G SS A G SS G
+Saber, G SS B A SS G
+Saber, G SS B G SS G
+Saber, G SS G A SS G
+Saber, G SS G B SS G
+Saber, A B SA A B A
+Saber, A B SA B G A
+Saber, A G SA A B A
+Saber, A G SA A G A
+Saber, A G SA A G B
+Saber, A G SA B A A
+Saber, A G SA G A A
+Saber, A G SA G B A
+Saber, A G SA G B B
+Saber, A G SA SS G A
+Saber, B A SA A B B
+Saber, B A SA A G B
+Saber, B A SA G B B
+Saber, B A SA SS B B
+Saber, B G SA A G B
+Saber, B G SA B A B
+Saber, B G SA B G B
+Saber, B G SA G A B
+Saber, B G SA G B B
+Saber, B G SA SS B B
+Saber, B G SA SS G B
+Saber, G A SA A B G
+Saber, G A SA B A G
+Saber, G A SA G B G
+Saber, G B SA A G G
+Saber, G B SA G A G
+Saber, A B A G A EX
+Saber, A B SA B A EX
+Saber, A G B G A EX
+Saber, B A G B B EX
+Saber, B G A B B EX
+Saber, B G A G B EX
+Saber, B G B G B EX
+Saber, B G SA A B EX
+Saber, G A B A G EX
+Saber, G A G B G EX
+Saber, G A SA * G EX
+Saber, G B A G G EX
+Saber, G B G B G EX
+Saber, * A B G G EX
+Saber, * G B A * EX
+Babel's Piece, A A A W A G
+Babel's Piece, A A A W B A
+Babel's Piece, A A A W B G
+Babel's Piece, A A A W G A
+Babel's Piece, A A W W A A
+Babel's Piece, A A W W B B
+Babel's Piece, A A W W G G
+Babel's Piece, A B W A A A
+Babel's Piece, A B W B B B
+Babel's Piece, A B W W B A
+Babel's Piece, A G W A A A
+Babel's Piece, A G W B B B
+Babel's Piece, A G W G G G
+Babel's Piece, A G W W A B
+Babel's Piece, A G W W B G
+Babel's Piece, A G W W G A
+Babel's Piece, B A G A A A
+Babel's Piece, B A W A A A
+Babel's Piece, B A W B B B
+Babel's Piece, B A W G G G
+Babel's Piece, B A W W A G
+Babel's Piece, B A W W B A
+Babel's Piece, B A W W B G
+Babel's Piece, B B B W A B
+Babel's Piece, B B B W A G
+Babel's Piece, B B B W B A
+Babel's Piece, B B B W B G
+Babel's Piece, B B B W G A
+Babel's Piece, B B B W G B
+Babel's Piece, B B W W A A
+Babel's Piece, B B W W B B
+Babel's Piece, B G W A A A
+Babel's Piece, B G W W A G
+Babel's Piece, B G W W B A
+Babel's Piece, B G W W B G
+Babel's Piece, G A A W A A
+Babel's Piece, G A W A A A
+Babel's Piece, G A W B B B
+Babel's Piece, G A W W B A
+Babel's Piece, G A W W G B
+Babel's Piece, G B W A A A
+Babel's Piece, G B W B B B
+Babel's Piece, G B W G G G
+Babel's Piece, G B W W A B
+Babel's Piece, G G G W A B
+Babel's Piece, G G G W A G
+Babel's Piece, G G G W B A
+Babel's Piece, G G G W G A
+Babel's Piece, G G G W G B
+Babel's Piece, G G W W A A
+Babel's Piece, G G W W B B
+Babel's Piece, G G W W G G
+Babel's Piece, * A A W G B
+Babel's Piece, * B G W B *
+Babel's Piece, A A W SA B B
+Babel's Piece, B B W SA G G
+Babel's Piece, B B SA W B B
+Babel's Piece, G * SA * A A
+Monster, A A A A A A
+Monster, A A A A B B
+Monster, A A A G G A
+Monster, A A A G G G
+Monster, A A B A B A
+Monster, A A B B * B
+Monster, A A G A A A
+Monster, A A G A G G
+Monster, A A G G G A
+Monster, A A G G G G
+Monster, A B A A A B
+Monster, A B A B A B
+Monster, A B B A A A
+Monster, A B B A B A
+Monster, A G A A A A
+Monster, A G A A G G
+Monster, A G A G G G
+Monster, B A A A B A
+Monster, B A A B B *
+Monster, B A B A B A
+Monster, B A B B A B
+Monster, B B A A A A
+Monster, B B A A A B
+Monster, B B A B A A
+Monster, B B B A B B
+Monster, B B B B A B
+Monster, B B B B B A
+Monster, B B B B B B
+Monster, B B B G B G
+Monster, B B G G G B
+Monster, B G A G G G
+Monster, B G B B G G
+Monster, B G B G B B
+Monster, B G G G B B
+Monster, B G G G G G
+Monster, G A A A G G
+Monster, G A G A G A
+Monster, G A G G G A
+Monster, G B B G G B
+Monster, G B G B B G
+Monster, G B G G B B
+Monster, G B * G G G
+Monster, G G A A A G
+Monster, G G A G G G
+Monster, G G B G G G
+Monster, G G G A G G
+Monster, G G G B * G
+Monster, G G G G B B
+Monster, G * G * A G
+Monster, * G G B G G
+Monster, A A A A A SX
+Monster, A A A G SX A
+Monster, A A A G SX G
+Monster, A A G A SX G
+Monster, A A * SX G G
+Monster, A A SX A A A
+Monster, A A SX G A A
+Monster, A B SX A A A
+Monster, A G G A SX G
+Monster, A G G * SX A
+Monster, A G SX A A G
+Monster, A G SX G G G
+Monster, A * G G SX G
+Monster, A SX A A A A
+Monster, B A * SX B *
+Monster, B A SX A B A
+Monster, B B A B SX B
+Monster, B B B B B SX
+Monster, B B B B SX B
+Monster, B B B G B SX
+Monster, B B B G G SX
+Monster, B B G G SX B
+Monster, B B SX B G *
+Monster, B B SX G B G
+Monster, B G B B B SX
+Monster, B G G G G SX
+Monster, G A SX G A G
+Monster, G B B B B SX
+Monster, G B G G SX G
+Monster, G B * SX G *
+Monster, G B SX B B G
+Monster, G B SX G B B
+Monster, G G B B SX B
+Monster, G G B B SX G
+Monster, G G G A SX A
+Monster, G G G B G SX
+Monster, G G G B SX B
+Monster, G G G G G SX
+Monster, G G G G SX A
+Monster, G G G G SX B
+Monster, G G G G SX G
+Monster, G G G SX G G
+Monster, G G SX G A A
+Monster, G G SX G B B
+Monster, G G SX G G G
+Monster, G SX G G G G
+Monster, * B * SX B B
+Monster, SX A A A B A
+Monster, SX A A G G A
+Monster, SX A A * * B
+Monster, SX B A A A A
+Monster, SX B B B B B
+Monster, A A A * G SA
+Monster, A A B A A SA
+Monster, A G G A A SA
+Monster, B A A A B SA
+Monster, G A B B G SA
+Monster, SA A A A A A
+Monster, SA A A A A B
+Monster, SA A B B A B
+Monster, SA A G G G G
+Monster, SA B A A A B
+Monster, SA B A B A B
+Monster, SA B A B B A
+Monster, SA B B B B B
+Monster, SA B B G B G
+Monster, SA B B G G B
+Monster, SA G A G A G
+Monster, SA G B B B G
+Monster, SA G B G B B
+Monster, SA G B G G G
+Monster, SA G G B G B
+Monster, SA G G G G G
+Monster, A A A B A S
+Monster, B A G G B S
+Monster, B B B A B S
+Monster, B B G G B S
+Monster, B G B G G S
+Monster, B G G B G S
+Monster, B * G B B S
+Monster, G B G G B S
+Monster, S A A B A A
+Monster, S A B A A B
+Monster, S A B B B A
+Monster, S A G A A G
+Monster, S A G G G A
+Monster, S B G B B *
+Monster, S B * * G G
+Monster, S G A G A A
+Monster, S G B B G B
+Monster, S G B G B G
+Monster, S G G G A A
+Monster, S * G * B G
+Monster, i, Skills denoted with X are attacks with an additional sealing effect.
+Savior, A A A G G G
+Savior, B B B A A A
+Savior, B B B B B B
+Savior, B B B G G G
+Savior, G G A B B A
+Savior, G G G A A A
+Savior, G G G B B B
+Savior, G G G G G G
+Savior, SS A A A A A
+Savior, SS A A A G G
+Savior, SS A A B A A
+Savior, SS A A B G G
+Savior, SS A A G A A
+Savior, SS B A B B A
+Savior, SS G A A G A
+Savior, SS G G A G B
+Savior, SS * A A B *
+Savior, A A SA B B G
+Savior, A A SA G * A
+Savior, SS A B SA A B
+Savior, SS B A SA B A
+Savior, SS B B SA B B
+Savior, SS B G SA SA G
+Savior, SS B SA G B B
+Savior, SS G SA A G B
+Savior, SS G SA A G G
+Savior, SS G SA B G A
+Savior, SS G SA B G B
+Savior, SS G SA B G G
+Savior, SS G SA G G A
+Savior, SS G SA G G B
+Savior, SS G SA G G G
+Savior, SS SS SS A SA SA
+Savior, SS SA B A A B
+Savior, SS SA B B A B
+Savior, SS SA B B B B
+Savior, SS SA B G B *
+Savior, SS SA B G G B
+Savior, SA A A A A *
+Savior, SA A A A G G
+Savior, SA A A B A A
+Savior, SA A A B B B
+Savior, SA * A A * B
+Savior, SA * * G B B
+Savior, S A A A B B
+Savior, S A A G B A
+Savior, S A A G B B
+Savior, S A A G G G
+Savior, S B G B A *
+Savior, S G G B G B
+Savior, S * A B B G
+Savior, S * B G B B
